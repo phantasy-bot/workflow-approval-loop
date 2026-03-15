@@ -1,0 +1,6 @@
+{
+  "slug": "workflow-approval-loop",
+  "kind": "workflow",
+  "repoUrl": "https://github.com/phantasy-bot/workflow-approval-loop",
+  "phase": "source-extracted"
+}

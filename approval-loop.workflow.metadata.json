@@ -1,0 +1,9 @@
+{
+  "name": "approval-loop",
+  "displayName": "Approval Loop",
+  "description": "Draft work, branch on approval, and either publish or revise.",
+  "author": "Phantasy Team",
+  "version": "1.0.0",
+  "category": "approvals",
+  "tags": ["approval", "review", "publishing", "automation"]
+}

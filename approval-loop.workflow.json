@@ -1,0 +1,69 @@
+{
+  "id": "approval-loop",
+  "name": "Approval Loop",
+  "description": "Draft work, branch on approval, and either publish or revise.",
+  "entryNodeId": "trigger-1",
+  "nodes": [
+    {
+      "id": "trigger-1",
+      "kind": "trigger",
+      "label": "Manual Start",
+      "config": {
+        "event": "manual"
+      }
+    },
+    {
+      "id": "draft-1",
+      "kind": "message",
+      "label": "Prepare Draft",
+      "config": {
+        "content": "Prepare the candidate output for review, including audience, goal, and the next recommended action."
+      }
+    },
+    {
+      "id": "approval-1",
+      "kind": "branch",
+      "label": "Approved?",
+      "config": {
+        "condition": "draft-1.content != \"\""
+      }
+    },
+    {
+      "id": "publish-1",
+      "kind": "message",
+      "label": "Publish",
+      "config": {
+        "content": "Publish the approved work and notify the next channel. Final draft: {{draft-1.content}}."
+      }
+    },
+    {
+      "id": "revise-1",
+      "kind": "message",
+      "label": "Revise",
+      "config": {
+        "content": "Collect revision feedback, adjust the draft, and route it back through approval."
+      }
+    }
+  ],
+  "edges": [
+    { "from": "trigger-1", "to": "draft-1" },
+    { "from": "draft-1", "to": "approval-1" },
+    {
+      "from": "approval-1",
+      "to": "publish-1",
+      "condition": "approval-1.result == true"
+    },
+    {
+      "from": "approval-1",
+      "to": "revise-1",
+      "condition": "default"
+    }
+  ],
+  "metadata": {
+    "workspace": "automations",
+    "extensionKind": "automation",
+    "category": "approvals",
+    "audience": "flagship",
+    "template": "approval-loop"
+  }
+}
