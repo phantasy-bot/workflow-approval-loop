@@ -2,6 +2,7 @@
 
 Draft work, branch on approval, and either publish or revise.
 
+Package: `@phantasy/workflow-approval-loop`
 Type: `workflow`
 Workspace: `automations`
 Extension kind: `automation`
@@ -11,7 +12,7 @@ Phase: `source-extracted`
 ## Install
 
 ```bash
-git clone https://github.com/phantasy-bot/workflow-approval-loop.git workflows/approval-loop
+phantasy extensions install workflow approval-loop
 ```
 
 ## Status

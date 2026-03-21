@@ -1,0 +1,43 @@
+{
+  "name": "@phantasy/workflow-approval-loop",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Draft work, branch on approval, and either publish or revise.",
+  "license": "MIT",
+  "files": [
+    "approval-loop.workflow.json",
+    "approval-loop.workflow.metadata.json",
+    "README.md",
+    "STATUS.md",
+    "SYNC_MANIFEST.json",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "keywords": [
+    "phantasy",
+    "workflow",
+    "approval-loop",
+    "approval",
+    "review",
+    "publishing",
+    "automation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phantasy-bot/workflow-approval-loop"
+  },
+  "homepage": "https://github.com/phantasy-bot/workflow-approval-loop",
+  "publishConfig": {
+    "access": "public"
+  },
+  "phantasy": {
+    "kind": "workflow",
+    "workspace": "automations",
+    "extensionKind": "automation",
+    "workflowRoot": ".",
+    "workflowFiles": [
+      "approval-loop.workflow.json",
+      "approval-loop.workflow.metadata.json"
+    ]
+  }
+}

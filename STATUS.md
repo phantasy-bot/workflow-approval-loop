@@ -14,6 +14,6 @@ This repo now receives a true source payload from the Phantasy monorepo. Keep re
 ## Install
 
 ```bash
-git clone https://github.com/phantasy-bot/workflow-approval-loop.git workflows/approval-loop
+phantasy extensions install workflow approval-loop
 ```
 
